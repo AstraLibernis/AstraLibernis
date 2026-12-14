@@ -33,9 +33,8 @@ not stale memory.
 ### Fast systems code in Zig
 | Project | What it is | Licence | Status |
 |---|---|---|---|
-| [**zarbor**](https://github.com/AstraLibernis/zarbor) | Gradient-boosted trees, random forests and regularised linear models for tabular CSV, dependency-free — with cross-validation and hyperparameter search as first-class subcommands. | LGPL-3.0+ | v0.6.0 |
+| [**zarbor**](https://github.com/AstraLibernis/zarbor) | Gradient-boosted trees, random forests and regularised linear models for tabular CSV, dependency-free — with cross-validation and hyperparameter search as first-class subcommands. Now also holds the former zneuro (neural networks, CPU and GPU) and zscour (dataset audit), on the `family-f1` branch until it is merged. | LGPL-3.0+ | v0.6.0 |
 | [**zsift**](https://github.com/AstraLibernis/zsift) | Zero-allocation parsing of delimited/tabular text — SIMD fast path, multi-core parsing at exact record boundaries, bounded-memory streaming. CSV by default. | LGPL-3.0+ | v0.5.0 · complete |
-| [**zscour**](https://github.com/AstraLibernis/zscour) | Audit and clean a tabular dataset's CSV files before modelling — malformed records, missing markers, duplicates, leaks, train/test shift. Single binary, built on zsift and zarbor. | GPL-3.0+ | v0.1.0 |
 
 ### Desktop
 | Project | What it is | Licence | Status |
