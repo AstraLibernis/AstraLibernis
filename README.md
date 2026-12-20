@@ -14,14 +14,17 @@ traceable to its source, every project understood down to the machine and
 closed with an honest, written conclusion. The build is the proof that the
 understanding is real — then the understanding is set free.
 
-**Focus:** Zig · portable SIMD · trustworthy measurement · grounding LLMs in
-real toolchains.
+**Focus:** Rust · trustworthy measurement · grounding LLMs in real
+toolchains.
 
 ---
 
 ## Projects
 
-### Grounding LLMs in the real toolchain
+New work is in Rust, starting 2026-12-20. The Zig projects below are
+archived: read-only, every result and conclusion kept as it was.
+
+### Grounding LLMs in the real toolchain (Zig, archived)
 Keep an AI writing *current, correct* code by checking it against ground truth,
 not stale memory.
 
@@ -29,13 +32,13 @@ not stale memory.
 |---|---|---|---|
 | [**zephem**](https://github.com/AstraLibernis/zephem) | A complete, self-checking map of the Zig std you actually have installed (and your project's dependencies), regenerated from the toolchain's own source; with **zcanon** in its `zcanon/` folder, the guard that checks an LLM's fresh Zig against that map and flags common LLM Zig mistakes. | GPL-3.0+ | v0.8.0 · archived 2026-12-20 |
 
-### Fast systems code in Zig
+### Fast systems code in Zig (archived)
 | Project | What it is | Licence | Status |
 |---|---|---|---|
 | [**zarbor**](https://github.com/AstraLibernis/zarbor) | Gradient-boosted trees, random forests and regularised linear models for tabular CSV, dependency-free — with cross-validation and hyperparameter search as first-class subcommands. Now also holds the former zneuro (neural networks, CPU and GPU) and zscour (dataset audit), on the `family-f1` branch until it is merged. | LGPL-3.0+ | v0.6.0 · archived 2026-12-20 |
 | [**zsift**](https://github.com/AstraLibernis/zsift) | Zero-allocation parsing of delimited/tabular text — SIMD fast path, multi-core parsing at exact record boundaries, bounded-memory streaming. CSV by default. | LGPL-3.0+ | v0.5.0 · archived 2026-12-20 |
 
-### Desktop
+### Desktop (archived)
 | Project | What it is | Licence | Status |
 |---|---|---|---|
 | [**zmural**](https://github.com/AstraLibernis/zmural) | A free live wallpaper manager for Windows and Linux — videos, pictures, GIFs and web pages behind your desktop icons, paused the moment a game takes the screen. | GPL-3.0+ | v0.1.1 · archived 2026-12-20 |
