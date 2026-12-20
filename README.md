@@ -27,18 +27,18 @@ not stale memory.
 
 | Project | What it is | Licence | Status |
 |---|---|---|---|
-| [**zephem**](https://github.com/AstraLibernis/zephem) | A complete, self-checking map of the Zig std you actually have installed (and your project's dependencies), regenerated from the toolchain's own source; with **zcanon** in its `zcanon/` folder, the guard that checks an LLM's fresh Zig against that map and flags common LLM Zig mistakes. | GPL-3.0+ | v0.8.0 · active |
+| [**zephem**](https://github.com/AstraLibernis/zephem) | A complete, self-checking map of the Zig std you actually have installed (and your project's dependencies), regenerated from the toolchain's own source; with **zcanon** in its `zcanon/` folder, the guard that checks an LLM's fresh Zig against that map and flags common LLM Zig mistakes. | GPL-3.0+ | v0.8.0 · archived 2026-12-20 |
 
 ### Fast systems code in Zig
 | Project | What it is | Licence | Status |
 |---|---|---|---|
-| [**zarbor**](https://github.com/AstraLibernis/zarbor) | Gradient-boosted trees, random forests and regularised linear models for tabular CSV, dependency-free — with cross-validation and hyperparameter search as first-class subcommands. Now also holds the former zneuro (neural networks, CPU and GPU) and zscour (dataset audit), on the `family-f1` branch until it is merged. | LGPL-3.0+ | v0.6.0 |
-| [**zsift**](https://github.com/AstraLibernis/zsift) | Zero-allocation parsing of delimited/tabular text — SIMD fast path, multi-core parsing at exact record boundaries, bounded-memory streaming. CSV by default. | LGPL-3.0+ | v0.5.0 · complete |
+| [**zarbor**](https://github.com/AstraLibernis/zarbor) | Gradient-boosted trees, random forests and regularised linear models for tabular CSV, dependency-free — with cross-validation and hyperparameter search as first-class subcommands. Now also holds the former zneuro (neural networks, CPU and GPU) and zscour (dataset audit), on the `family-f1` branch until it is merged. | LGPL-3.0+ | v0.6.0 · archived 2026-12-20 |
+| [**zsift**](https://github.com/AstraLibernis/zsift) | Zero-allocation parsing of delimited/tabular text — SIMD fast path, multi-core parsing at exact record boundaries, bounded-memory streaming. CSV by default. | LGPL-3.0+ | v0.5.0 · archived 2026-12-20 |
 
 ### Desktop
 | Project | What it is | Licence | Status |
 |---|---|---|---|
-| [**zmural**](https://github.com/AstraLibernis/zmural) | A free live wallpaper manager for Windows and Linux — videos, pictures, GIFs and web pages behind your desktop icons, paused the moment a game takes the screen. | GPL-3.0+ | v0.1.1 |
+| [**zmural**](https://github.com/AstraLibernis/zmural) | A free live wallpaper manager for Windows and Linux — videos, pictures, GIFs and web pages behind your desktop icons, paused the moment a game takes the screen. | GPL-3.0+ | v0.1.1 · archived 2026-12-20 |
 
 ---
 
